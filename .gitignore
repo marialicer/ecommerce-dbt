@@ -1,5 +1,28 @@
-
+# dbt
 target/
 dbt_packages/
 logs/
 .env
+dbt_modules/
+
+# Credenciais e ambiente
+.env
+profiles.yml
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Airflow (se rodar algo local dentro do repo)
+airflow.db
+airflow-webserver.pid
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
