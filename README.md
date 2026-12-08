@@ -60,7 +60,6 @@ dbt_build  →  dbt_docs_generate
 - Pipeline diário e automatizado, com execução registrada no Airflow.
 - 21 testes de qualidade executados a cada rodada.
 - Documentação e linhagem de dados geradas automaticamente.
-- [ajuste: ex.: tempo de execução do pipeline, nº de linhas das tabelas mart]
 
 ## Próximas etapas
 
